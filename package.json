@@ -1,0 +1,46 @@
+{
+  "name": "lms-plugin-powershell7",
+  "version": "3.0.0",
+  "description": "LM Studio plugin for persistent, async-capable PowerShell 7 execution with a real AST policy engine.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "lms dev",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && tsc -p tsconfig.test.json",
+    "test": "tsc -p tsconfig.test.json && node --test tests/unit.test.mjs tests/ast-security.test.mjs tests/integration.test.mjs",
+    "push": "lms push"
+  },
+  "keywords": [
+    "lm-studio",
+    "lmstudio",
+    "powershell",
+    "powershell7",
+    "powershell-lmstudio",
+    "powershell7-lmstudio",
+    "powershell-lm-studio",
+    "powershell7-lm-studio",
+    "pwsh-lm-studio",
+    "automation-lmstudio",
+    "pwsh-lmstudio",
+    "automation-lm-studio",
+    "lmstudio-tools",
+    "lm-studio-tools",
+    "local-ai-agent",
+    "lm-studio-agent",
+    "lmstudio-agent",
+    "lm-studio-powershell",
+    "lmstudio-powershell",
+    "lm-studio-plugin",
+    "lmstudio-plugin"
+  ],
+  "author": "soumyajit7038",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@lmstudio/sdk": "^1.5.0",
+    "zod": "3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.8",
+    "typescript": "^5.6.3"
+  }
+}

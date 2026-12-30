@@ -1,0 +1,7 @@
+{
+  "type": "plugin",
+  "runner": "node",
+  "owner": "soumyajit7038",
+  "name": "powershell7",
+  "revision": 2
+}

@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+.venv/
+
+# TypeScript / build artifacts
+dist/
+build/
+out/
+.test-dist/
+*.tsbuildinfo
+
+# LM Studio local runtime files
+.lmstudio/
+.powershell7-scripts/
+.powershell7-outputs/
+.powershell7-audit.log
+.powerShell7-audit.log
+.powershell7-audit.jsonl
+*.log
+
+# Environment / local config
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Test artifacts
+test_script.ps1
+test_script2.ps1
+hello.ps1
+hello-final.ps1
+host-test.ps1
+policy.ps1
+diskwipe.ps1
+diskwipe-final.ps1
+evil.ps1
+
+# Package manager debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
